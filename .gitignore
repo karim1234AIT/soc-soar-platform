@@ -1,0 +1,22 @@
+# Secrets - ne jamais publier
+.env
+*.env
+*_original.json
+*.key
+
+# Fichiers Shuffle non nettoyes (garde uniquement les *_CLEAN.json)
+SOC-Generic-Pipeline (100).json
+
+# Bases de donnees locales
+*.db
+alerts.db
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
